@@ -20,7 +20,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className="mr-4 ml-4">{children}</body>
+      <body suppressHydrationWarning className="mr-4 ml-4">
+        {children}
+      </body>
     </html>
   );
 }

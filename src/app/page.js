@@ -3,8 +3,8 @@ import Header from "./components/Header";
 import ProductList from "./components/ProductList";
 import Footer from "./components/Footer";
 import CategoryList from "./components/CategoryList";
-
 import { Suspense } from "react";
+
 export default async function Home({ searchParams }) {
   return (
     <Suspense>
